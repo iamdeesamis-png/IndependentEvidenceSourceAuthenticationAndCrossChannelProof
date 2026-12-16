@@ -1,0 +1,43 @@
+{
+  "audit_chain": {
+    "entries": 2,
+    "head": "47c27d9c7e937360dd2b064a9c52070f8640257744ca1fbb6077415500eead40",
+    "valid": true
+  },
+  "ceremony_effect": "NONE",
+  "channel_independence": "PASS",
+  "channels_verified_synthetic": 2,
+  "confirmation": {
+    "attestation_digest": "cb7b3ecc96d58579c71071ed802d765423ff99ba4411a9040095873f61b9d2bb",
+    "authority_scope": [
+      "REPO38:EVIDENCE_AUTHENTICATION"
+    ],
+    "channel_ids": [
+      "CHANNEL:archive-a",
+      "CHANNEL:archive-b"
+    ],
+    "confirmation_digest": "45194d843569c1b9fa9e21e41ffe690b29ac044e28f50ec260f41c1a92c4e7fa",
+    "confirmed_at": "2026-12-16T10:41:31.707978+00:00",
+    "retrieval_receipt_digests": [
+      "be8ff7e3c19e9297c8cab3c800a4e134dafd8613fbd48fa82443d5c0a3036abd",
+      "86dc72bcdcf81e72150885fbcc69fe041950416bc3872cee196b0e1122b0f08b"
+    ],
+    "schema": "CrossChannelConfirmation/1",
+    "signature_algorithm": "Ed25519",
+    "source_fingerprint": "7ea2f722fa5cabefa1ecd5672df9a947bdd9a7b05397e1fc3e4a2da4a712bed6",
+    "source_id": "SRC:synthetic-source",
+    "source_reference": "SYNTHETIC:source-record",
+    "status": "PASS_SYNTHETIC_CROSS_CHANNEL",
+    "synthetic": true
+  },
+  "confirmations_synthetic": 1,
+  "decision": "SYNTHETIC_CROSS_CHANNEL_CONFIRMATION",
+  "errors": [],
+  "live_effect": "NONE",
+  "matching_fingerprint": true,
+  "production": "BLOCKED_L0",
+  "source_signature": "PASS_SYNTHETIC_CROSS_CHANNEL",
+  "sources_registered_synthetic": 1,
+  "synthetic": true,
+  "verdict": "PASS"
+}

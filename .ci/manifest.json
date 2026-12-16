@@ -1,0 +1,36 @@
+{
+  "name": "Repo40 offline source authentication and cross-channel CI",
+  "version": 1,
+  "runtime": "Python standard library plus optional pre-existing OpenSSL CLI",
+  "network": false,
+  "package_install": false,
+  "upstream_write": false,
+  "real_sources_or_keys": false,
+  "production_execution": false,
+  "deployment": false,
+  "live_baseline": {
+    "sources_registered": 0,
+    "channels_verified": 0,
+    "confirmations": 0,
+    "verdict": "NO_GO",
+    "production": "BLOCKED_L0"
+  },
+  "synthetic_expected": {
+    "sources_registered": 1,
+    "channels_verified": 2,
+    "confirmations": 1,
+    "signature_algorithms": ["Ed25519", "ECDSA-P256-SHA256"],
+    "live_effect": "NONE",
+    "ceremony_effect": "NONE",
+    "production": "BLOCKED_L0"
+  },
+  "commands": [
+    "python3 -m compileall -q cpp tests",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m cpp live-evaluate",
+    "python3 -m cpp registry-check",
+    "python3 -m cpp provider-inventory",
+    "python3 -m cpp simulate",
+    "python3 -m cpp verify-audit"
+  ]
+}

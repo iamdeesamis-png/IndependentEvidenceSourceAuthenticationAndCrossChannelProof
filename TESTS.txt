@@ -1,0 +1,36 @@
+test_bad_receipt_digest_blocks (test_cross_channel.CrossChannelTests.test_bad_receipt_digest_blocks) ... ok
+test_channel_fingerprint_mismatch_blocks (test_cross_channel.CrossChannelTests.test_channel_fingerprint_mismatch_blocks) ... ok
+test_forged_channel_retrieval_signature_blocked (test_cross_channel.CrossChannelTests.test_forged_channel_retrieval_signature_blocked) ... ok
+test_forged_source_signature_blocked (test_cross_channel.CrossChannelTests.test_forged_source_signature_blocked) ... ok
+test_future_retrieval_receipt_blocked (test_cross_channel.CrossChannelTests.test_future_retrieval_receipt_blocked) ... ok
+test_fuzz_malformed_receipts_fail_closed (test_cross_channel.CrossChannelTests.test_fuzz_malformed_receipts_fail_closed) ... ok
+test_fuzz_malformed_registries_fail_closed (test_cross_channel.CrossChannelTests.test_fuzz_malformed_registries_fail_closed) ... ok
+test_live_evaluation_exact (test_cross_channel.CrossChannelTests.test_live_evaluation_exact) ... ok
+test_one_channel_quorum_blocks (test_cross_channel.CrossChannelTests.test_one_channel_quorum_blocks) ... ok
+test_public_key_outside_synthetic_root_blocks (test_cross_channel.CrossChannelTests.test_public_key_outside_synthetic_root_blocks) ... ok
+test_quarantine_unknown_channel_blocks (test_cross_channel.CrossChannelTests.test_quarantine_unknown_channel_blocks) ... ok
+test_quarantined_channel_blocks (test_cross_channel.CrossChannelTests.test_quarantined_channel_blocks) ... ok
+test_registry_requires_independence_proof_refs (test_cross_channel.CrossChannelTests.test_registry_requires_independence_proof_refs) ... ok
+test_replayed_retrieval_receipt_blocked (test_cross_channel.CrossChannelTests.test_replayed_retrieval_receipt_blocked) ... ok
+test_replayed_source_attestation_blocked (test_cross_channel.CrossChannelTests.test_replayed_source_attestation_blocked) ... ok
+test_repo39_authenticity_binding_integration (test_cross_channel.CrossChannelTests.test_repo39_authenticity_binding_integration) ... ok
+test_repo39_binding_requires_confirmation (test_cross_channel.CrossChannelTests.test_repo39_binding_requires_confirmation) ... ok
+test_same_control_domain_channels_block (test_cross_channel.CrossChannelTests.test_same_control_domain_channels_block) ... ok
+test_same_infrastructure_channels_block (test_cross_channel.CrossChannelTests.test_same_infrastructure_channels_block) ... ok
+test_same_operator_channels_block (test_cross_channel.CrossChannelTests.test_same_operator_channels_block) ... ok
+test_stale_retrieval_receipt_blocked (test_cross_channel.CrossChannelTests.test_stale_retrieval_receipt_blocked) ... ok
+test_stale_source_attestation_blocked (test_cross_channel.CrossChannelTests.test_stale_source_attestation_blocked) ... ok
+test_synthetic_ecdsa_two_channel_confirmation_pass (test_cross_channel.CrossChannelTests.test_synthetic_ecdsa_two_channel_confirmation_pass) ... ok
+test_synthetic_ed25519_two_channel_confirmation_pass (test_cross_channel.CrossChannelTests.test_synthetic_ed25519_two_channel_confirmation_pass) ... ok
+test_synthetic_simulation_decision_record_only (test_cross_channel.CrossChannelTests.test_synthetic_simulation_decision_record_only) ... ok
+test_unverified_channel_independence_blocks (test_cross_channel.CrossChannelTests.test_unverified_channel_independence_blocks) ... ok
+test_wrong_channel_signing_key_blocked (test_cross_channel.CrossChannelTests.test_wrong_channel_signing_key_blocked) ... ok
+test_wrong_scope_blocks (test_cross_channel.CrossChannelTests.test_wrong_scope_blocks) ... ok
+test_wrong_source_fingerprint_blocked (test_cross_channel.CrossChannelTests.test_wrong_source_fingerprint_blocked) ... ok
+test_wrong_source_id_signature_blocked (test_cross_channel.CrossChannelTests.test_wrong_source_id_signature_blocked) ... ok
+test_wrong_source_reference_blocked (test_cross_channel.CrossChannelTests.test_wrong_source_reference_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 2.196s
+
+OK

@@ -1,0 +1,23 @@
+# Repo40 status
+
+- Board key: independentevidencesourceauthenticationandcrosschannelproof-repo40
+- Board item: 40d40e95-7ac1-4d3c-b71e-2d39b5308e94
+- Claimant: chatgpt-penguin
+- Workspace: ~/work/IndependentEvidenceSourceAuthenticationAndCrossChannelProof
+- Upstream repositories: 40/40 manifests PASS before/after; all digests identical; read-only.
+- Repo39 / Repo38: read-only integration inputs; Repo39 AUTHENTICITY_CHECKED integration test passes.
+- Source registry: 0 live sources; 0 live channels.
+- Live confirmations: 0; live retrieval receipts: 0.
+- Live decision: NO_GO; ceremony NO_GO unchanged; production BLOCKED_L0.
+- Synthetic source signature: Ed25519 PASS.
+- Synthetic channel receipt signatures: Ed25519 and ECDSA-P256-SHA256 PASS.
+- Synthetic cross-channel result: 1 source, 2 independent channels, 1 confirmation, matching fingerprint, audit chain valid.
+- Negative gates: fingerprint mismatch, operator/infrastructure/control-domain collision, forged/wrong-source signatures, replay, stale/future receipts, wrong scope, bad receipt digest, quarantine, insufficient quorum.
+- Repo39 binding: exact source fingerprint and source reference matched; AUTHENTICITY_CHECKED event and Repo40 confirmation digest linked into Repo39 audit chain.
+- Tests: 31/31 PASS; unit, integration, negative and fuzz.
+- OpenSSL: existing local OpenSSL 3.5.7; no install.
+- Synthetic keys only: copied Repo32 test fixtures; not production keys.
+- Replay/quarantine state is process-local; durable rollback-resistant state is NOT IMPLEMENTED and remains a production gate.
+- No real source, identity, operator, key, PII or evidence was acquired or created.
+- No network, installs, signup, phone, spend, external connections, deployment, execution or release.
+- Local Git initialized; no commits and no remotes.
